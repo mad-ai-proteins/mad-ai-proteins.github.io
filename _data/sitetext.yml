@@ -140,6 +140,7 @@ en: &DEFAULT_EN
         title: "Structural Microbiology Guided by AI, Grounded by Data"
         location: "Room 1109, McArdle Building"
         time: "12-1 pm"
+        rsvp_link: https://docs.google.com/forms/d/e/1FAIpQLSfzDaN57_zSi6QFkdVmoefHr8WXBNikErsPHefKuvFL5nEufA/viewform?usp=dialog
 
       - date: "2026-11-12"
         semester: "Fall 2026"
@@ -154,6 +155,7 @@ en: &DEFAULT_EN
         title: "TBD"
         location: "Room 1109, McArdle Building"
         time: "12-1 pm"
+        rsvp_linke: https://docs.google.com/forms/d/e/1FAIpQLScLty4Ks2XEqA_WG5X7myXS6p4rYp6aCKAP0ybHPnU0YM8Hmw/viewform?usp=dialog
 
       # Add more seminars here as they are scheduled
       # - date: "2025-01-15"
