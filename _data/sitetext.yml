@@ -155,7 +155,7 @@ en: &DEFAULT_EN
         title: "TBD"
         location: "Room 1109, McArdle Building"
         time: "12-1 pm"
-        rsvp_linke: https://docs.google.com/forms/d/e/1FAIpQLScLty4Ks2XEqA_WG5X7myXS6p4rYp6aCKAP0ybHPnU0YM8Hmw/viewform?usp=dialog
+        rsvp_link: https://docs.google.com/forms/d/e/1FAIpQLScLty4Ks2XEqA_WG5X7myXS6p4rYp6aCKAP0ybHPnU0YM8Hmw/viewform?usp=dialog
 
       # Add more seminars here as they are scheduled
       # - date: "2025-01-15"
